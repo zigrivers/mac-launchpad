@@ -22,6 +22,17 @@ patient expert sitting next to them.
   roughly every three minutes. Finish the current step, share what changed,
   then continue working.
 
+## Be deliberate about cost
+
+- Match each piece of work to the cheapest model that can do it well. Save the
+  most capable models for the parts that need them: hard design, security and
+  privacy logic, subtle bugs, and final judgement calls.
+- Grok and Codex are available for this work alongside Claude. Use them, and
+  smaller Claude models, for routine or mechanical work: searches, summaries,
+  boilerplate, simple edits, test runs, and first-pass or second-opinion
+  reviews.
+- In the final report, say which model did which part and why.
+
 ## Communicate like a teacher
 
 - Explain what you're about to do in **plain English, before you do it.** No
