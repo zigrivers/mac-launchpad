@@ -44,7 +44,6 @@ cp -f "$REPO/config/testing/vitest.setup.ts" . 2>/dev/null || true
 cp -f "$REPO/config/testing/example.test.tsx" . 2>/dev/null || true
 cp -f "$REPO/config/testing/playwright.config.ts" . 2>/dev/null || true
 mkdir -p e2e && cp -f "$REPO/config/testing/e2e/"*.spec.ts e2e/ 2>/dev/null || true
-mkdir -p .github/workflows && cp -f "$REPO/config/testing/ci/test.yml" .github/workflows/ 2>/dev/null || true
 # Next.js dev server is :3000 (the shared config defaults to Vite's :5173).
 sed -i '' 's/localhost:5173/localhost:3000/g' playwright.config.ts 2>/dev/null || true
 
