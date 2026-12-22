@@ -241,6 +241,9 @@ You have a live browser and a real test stack. Use both.
   create, copy, enable, or trigger Actions workflows. Check for automatic
   triggers before pushing or opening a pull request. If a required check
   depends on Actions, report the conflict without bypassing the check.
+  One exception: merging to `main` in the setup kit's own repo (`mac-launchpad`)
+  makes GitHub republish its docs site ("pages build and deployment"). That is
+  allowed without asking. It covers no other workflow or repo.
 - For **mobile** apps, write a **Maestro** flow (`maestro test flow.yaml`).
 - Never claim a feature works until its tests pass. Show the green result.
 
