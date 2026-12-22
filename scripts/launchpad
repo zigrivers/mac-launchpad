@@ -8,6 +8,7 @@
 #   launchpad report   Bundle a secret-free diagnostic to send for help
 #   launchpad doctor   Health-check the setup (green/red)
 #   launchpad update   Update all your tools
+#   launchpad stop     Stop the app on a port, if it runs from this worktree
 #   launchpad notify   Desktop notification (the agents use this)
 #   launchpad help     Show this
 
@@ -32,6 +33,7 @@ launchpad — your setup's command center
   launchpad report    Bundle a secret-free diagnostic file to send for help
   launchpad doctor    Health-check your setup (green ✔ / red ✘)
   launchpad update    Update all your tools
+  launchpad stop      Stop the app on a port, only if this worktree started it
   launchpad notify    Send yourself a desktop notification
   launchpad spend     Show today's + this month's AI spend
   launchpad nudge     Turn the unsaved-work nudge on/off
@@ -56,6 +58,7 @@ case "$cmd" in
   report)  exec bash "$ROOT/scripts/report.sh" "$@" ;;
   doctor)  exec bash "$ROOT/lib/doctor.sh" "$@" ;;
   update)  exec bash "$ROOT/scripts/update.sh" "$@" ;;
+  stop)    exec bash "$ROOT/scripts/stop.sh" "$@" ;;
   notify)  exec "$HOME/.local/bin/launchpad-notify" "$@" ;;
   spend)   exec bash "$ROOT/scripts/spend-check.sh" --summary "$@" ;;
   secrets) exec bash "$ROOT/scripts/secrets.sh" "$@" ;;
