@@ -41,7 +41,7 @@ Add scripts to `package.json`:
 | `e2e/example.spec.ts` | Sample end-to-end test |
 | `e2e/accessibility.spec.ts` | axe accessibility check on a page |
 | `e2e/visual.spec.ts` | `toHaveScreenshot()` visual regression |
-| `ci/test.yml` | GitHub Actions: runs Vitest + Playwright on push (copy to `.github/workflows/`) |
+| `ci/test.yml` | Retired. The house rule is to run checks locally and never use GitHub Actions; new projects no longer get this file. |
 | `maestro/flow.yaml` | Sample Maestro mobile e2e flow |
 
 ## Run them
