@@ -10,6 +10,17 @@
 approval_policy = "never"
 sandbox_mode    = "danger-full-access"
 
+model                = "gpt-6.3-astra"
+model_reasoning_effort = "medium"
+# --- Context budget ----------------------------------------------------------
+# GPT-6.3 Astra bills the WHOLE request at long-context rates once input passes
+# 272,000 tokens. Keep sessions under it and compact early.
+model_context_window = 272000
+model_auto_compact_token_limit = 220000
+tool_output_token_limit = 10000
+plan_mode_reasoning_effort = "high"
+# -----------------------------------------------------------------------------
+
 # --- Tighter alternative ----------------------------------------------------
 # To keep the agent boxed inside your project folder instead of full access,
 # comment out the sandbox_mode line above and uncomment this block:
